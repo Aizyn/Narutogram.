@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Naruto • Profile</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-left">
+      <img src="assets/images/instagram-logo.png" alt="Instagram Logo" class="nav-logo">
+    </div>
+    <div class="nav-right">
+      <button id="dark-toggle">🌙</button>
+      <a href="home.html"><i class="fas fa-home"></i></a>
+      <i class="fas fa-search"></i>
+      <i class="fas fa-paper-plane"></i>
+      <i class="fas fa-user-circle"></i>
+    </div>
+  </nav>
+
+  <!-- Profile Container -->
+  <main class="home-container">
+    <div class="profile-container">
+      <div class="profile-header">
+        <img src="assets/images/profile1.jpg" alt="Profile Picture" class="profile-pic">
+        <div>
+          <h2>naruto</h2>
+          <p>Ninja of Konoha</p>
+        </div>
+        <button id="follow-btn">Follow</button>
+        <div class="follow-info"><span id="followers">120 followers</span></div>
+      </div>
+
+      <div class="profile-posts">
+        <!-- Post 1 -->
+        <div class="post" data-post-id="1">
+          <img src="assets/images/post1.jpg" alt="post image" class="post-img">
+          <div class="post-actions">
+            <i class="far fa-heart like-btn"></i>
+            <i class="far fa-comment comment-btn"></i>
+            <i class="far fa-paper-plane"></i>
+          </div>
+          <div class="post-stats">
+            <span class="like-count empty">0 likes</span>
+            <span class="comment-count empty">0 comments</span>
+          </div>
+          <div class="post-caption"><b>naruto</b> Training hard today for the next mission!</div>
+        </div>
+
+        <!-- Post 2 -->
+        <div class="post" data-post-id="2">
+          <img src="assets/images/post4.jpg" alt="post image" class="post-img">
+          <div class="post-actions">
+            <i class="far fa-heart like-btn"></i>
+            <i class="far fa-comment comment-btn"></i>
+            <i class="far fa-paper-plane"></i>
+          </div>
+          <div class="post-stats">
+            <span class="like-count empty">0 likes</span>
+            <span class="comment-count empty">0 comments</span>
+          </div>
+          <div class="post-caption"><b>naruto</b> Me with my friends.</div>
+        </div>
+
+        <!-- Post 3 -->
+        <div class="post" data-post-id="3">
+          <img src="assets/images/post5.jpg" alt="post image" class="post-img">
+          <div class="post-actions">
+            <i class="far fa-heart like-btn"></i>
+            <i class="far fa-comment comment-btn"></i>
+            <i class="far fa-paper-plane"></i>
+          </div>
+          <div class="post-stats">
+            <span class="like-count empty">0 likes</span>
+            <span class="comment-count empty">0 comments</span>
+          </div>
+          <div class="post-caption"><b>naruto</b> Hidden leaf adventures.</div>
+        </div>
+
+        <!-- Post 4 -->
+        <div class="post" data-post-id="4">
+          <img src="assets/images/post6.jpg" alt="post image" class="post-img">
+          <div class="post-actions">
+            <i class="far fa-heart like-btn"></i>
+            <i class="far fa-comment comment-btn"></i>
+            <i class="far fa-paper-plane"></i>
+          </div>
+          <div class="post-stats">
+            <span class="like-count empty">0 likes</span>
+            <span class="comment-count empty">0 comments</span>
+          </div>
+          <div class="post-caption"><b>naruto</b> Going on a mission with Team 7.</div>
+        </div>
+
+        <!-- Post 5 -->
+        <div class="post" data-post-id="5">
+          <img src="assets/images/post7.jpg" alt="post image" class="post-img">
+          <div class="post-actions">
+            <i class="far fa-heart like-btn"></i>
+            <i class="far fa-comment comment-btn"></i>
+            <i class="far fa-paper-plane"></i>
+          </div>
+          <div class="post-stats">
+            <span class="like-count empty">0 likes</span>
+            <span class="comment-count empty">0 comments</span>
+          </div>
+          <div class="post-caption"><b>naruto</b> Naruto and Sasuke.</div>
+        </div>
+
+        <!-- Post 6 -->
+        <div class="post" data-post-id="6">
+          <img src="assets/images/post8.jpg" alt="post image" class="post-img">
+          <div class="post-actions">
+            <i class="far fa-heart like-btn"></i>
+            <i class="far fa-comment comment-btn"></i>
+            <i class="far fa-paper-plane"></i>
+          </div>
+          <div class="post-stats">
+            <span class="like-count empty">0 likes</span>
+            <span class="comment-count empty">0 comments</span>
+          </div>
+          <div class="post-caption"><b>naruto</b> The day I become Hokage!</div>
+        </div>
+
+        <!-- Post 7 -->
+        <div class="post" data-post-id="7">
+          <img src="assets/images/post9.jpg" alt="post image" class="post-img">
+          <div class="post-actions">
+            <i class="far fa-heart like-btn"></i>
+            <i class="far fa-comment comment-btn"></i>
+            <i class="far fa-paper-plane"></i>
+          </div>
+          <div class="post-stats">
+            <span class="like-count empty">0 likes</span>
+            <span class="comment-count empty">0 comments</span>
+          </div>
+          <div class="post-caption"><b>naruto</b> Success got no shortcut. It takes years of hard work and dedication.</div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Comment Modal -->
+  <div id="commentModal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+      <h3>Comments</h3>
+      <div class="comments-list"></div>
+      <input type="text" id="commentInput" placeholder="Add a comment..." />
+      <button id="postComment">Post</button>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
